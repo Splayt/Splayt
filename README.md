@@ -1,41 +1,55 @@
-## Hi there 👋
+# Егор Дмитриев · Senior QA Engineer
 
+**FinTech · Web & Mobile testing · API · QA processes**
 
+Помогаю выпускать качественные цифровые продукты: выстраиваю процессы тестирования, проверяю веб- и мобильные приложения, API и данные, развиваю команды.
 
-## Резюме и ссылки
-:star:[Headhunter](https://spb.hh.ru/resume/84023f5aff08fc6bd80039ed1f444262433365) \
-:star:[LinkedIn](https://www.linkedin.com/in/egor-dmitriev1/) \
-:star:[telegram](http://t.me/soupwithwater)
+[![Портфолио](https://img.shields.io/badge/QA_портфолио-116B54?style=for-the-badge&logo=github&logoColor=white)](https://splayt.github.io/QA-Portfolio/)
+[![Резюме](https://img.shields.io/badge/Резюме_HH-E42325?style=for-the-badge&logoColor=white)](https://spb.hh.ru/resume/84023f5aff08fc6bd80039ed1f444262433365)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/egor-dmitriev1/)
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](http://t.me/soupwithwater)
 
-## Stack & skills
-### Development Tools and Languages:
-![Header](https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=3776AB)
+[Опыт](#опыт) · [Результаты](#результаты) · [Стек](#стек) · [Проекты](#проекты) · [Контакты](#контакты)
 
+## Опыт
 
-### Testing Frameworks and Libraries:
-![Header](https://img.shields.io/badge/selenium-090909?style=for-the-badge&logo=selenium&logoColor=43B02A) 
-![Header](https://img.shields.io/badge/pytest-090909?style=for-the-badge&logo=pytest&logoColor=3776AB) 
+| Компания | Направление |
+| --- | --- |
+| **Газпромбанк Автолизинг** | Главный инженер по тестированию · развитие QA и релизных процессов |
+| **БИФИТ** | Ручное тестирование веб- и мобильных продуктов дистанционного банковского обслуживания |
 
-### Version Control Systems:
-![Header](https://img.shields.io/badge/Github-090909?style=for-the-badge&logo=github&logoColor=8cc4d7)
+4+ года коммерческого опыта в QA. Финтех, e-commerce, функциональное, регрессионное и интеграционное тестирование.
 
-### Databases and Tools:
-![Header](https://img.shields.io/badge/MySQL-090909?style=for-the-badge&logo=mysql&logoColor=00618a)
-![Header](https://img.shields.io/badge/Datagrip-090909?style=for-the-badge&logo=datagrip&logoColor=f7f7f7)
+## Результаты
 
-### API Tools and Documentation:
-![Header](https://img.shields.io/badge/Postman-090909?style=for-the-badge&logo=postman&logoColor=f76935)
-![Header](https://img.shields.io/badge/Swagger-090909?style=for-the-badge&logo=swagger&logoColor=7ede2b)
+| Показатель | Что сделал |
+| --- | --- |
+| **120 → 25 мин** | Инициировал внедрение автоматизированных smoke-проверок, сократив время тестирования примерно на 79%. |
+| **4 сотрудника** | Наставничество и онбординг сотрудников команды. |
+| **QA с нуля** | Выстроил процесс тестирования, внедрил TestIT и подготовил регламенты работы. |
+| **50%+** | Подготовил более половины документации для регрессионного тестирования. |
 
-### Monitoring and Visualization:
-![Header](https://img.shields.io/badge/Kibana-090909?style=for-the-badge&logo=kibana&logoColor=005571)
+## Стек
 
-### Project Management and Collaboration:
-![Header](https://img.shields.io/badge/Jira-090909?style=for-the-badge&logo=jira&logoColor=136be1)
-![Header](https://img.shields.io/badge/Confluence-090909?style=for-the-badge&logo=confluence&logoColor=136be1)
+| Область | Инструменты и практики |
+| --- | --- |
+| Testing | Manual · Functional · Regression · Smoke · Integration · Mobile (iOS / Android) |
+| API | REST · SOAP · Postman · Swagger |
+| Data | SQL · PostgreSQL · MS SQL · Oracle · MySQL · DataGrip |
+| QA management | TestIT · Jira · Confluence · Test Cases · Test Plans |
+| Диагностика | Kibana · Chrome DevTools · Charles Proxy |
+| Version control | Git · GitHub |
+| Automation | Python · Pytest · Selenium (базовый уровень, учебные проекты) |
 
+## Проекты
 
-### Network Analysis Tools:
-![Header](https://img.shields.io/badge/CharlesProxy-090909?style=for-the-badge&logo=charles&logoColor=8cc4d7)
+| Проект | Описание |
+| --- | --- |
+| [QA Portfolio](https://splayt.github.io/QA-Portfolio/) · [исходники](https://github.com/Splayt/QA-Portfolio) | Сайт-портфолио: опыт, результаты, технические навыки, образование и контакты. |
+| Учебные проекты по QA Automation | Практика Python, Pytest и Selenium: тестовые сценарии и UI-автотесты. Исходники доступны по запросу. |
 
+**Обучение:** курс «Автоматизатор тестирования на Python» (Яндекс Практикум, завершён в марте 2026 года).
 
+## Контакты
+
+[Портфолио](https://splayt.github.io/QA-Portfolio/) · [HeadHunter](https://spb.hh.ru/resume/84023f5aff08fc6bd80039ed1f444262433365) · [LinkedIn](https://www.linkedin.com/in/egor-dmitriev1/) · [Telegram](http://t.me/soupwithwater)
